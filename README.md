@@ -13,6 +13,6 @@
  
  <hr/>
  
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=FluffyDoesStuff&show_icons=true&theme=radical)
+![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=ChristianIzak&show_icons=true&theme=radical)
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=FluffyDoesStuff&layout=compact&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ChristianIzak&layout=compact&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
